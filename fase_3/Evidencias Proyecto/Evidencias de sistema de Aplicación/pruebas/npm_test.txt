@@ -1,0 +1,13 @@
+
+> frontend@0.1.0 test
+> tsx tests/logica.test.mts
+
+OK   PT-08 hash scrypt con prefijo y sal distinta por usuario
+OK   PT-08 acepta la clave correcta
+OK   PT-08 rechaza la clave incorrecta
+OK   PT-09 borrador -> en_revision permitido
+OK   PT-09 borrador -> publicado bloqueado
+OK   PT-09 publicado no admite transiciones
+OK   PT-10 revisor no gestiona usuarios
+OK   PT-10 autor ve solo Contenido
+OK   PT-10 administrador ve 3 vistas

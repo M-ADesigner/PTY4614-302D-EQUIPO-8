@@ -1,7 +1,7 @@
 # Proyecto APT — Plataforma de Publicación Asistida por IA
 
 > **Cliente:** Cámara Chilena de Inteligencia Artificial (CCHIA)
-> **Estado (23-10-2026):** Fase 2, desarrollo. Plataforma operativa en entorno QA; revisión parcial; integración de IA fuera del alcance actual.
+> **Estado (28-11-2026):** Fase 3, cierre. Flujo editorial operativo (verificado en entorno local); integración de IA pendiente.
 
 APT es una plataforma orientada a facilitar la **recopilación, generación, revisión y publicación de contenido**, utilizando inteligencia artificial como herramienta de apoyo durante el proceso de creación.
 
@@ -11,18 +11,18 @@ APT es una plataforma orientada a facilitar la **recopilación, generación, rev
 
 | Componente | Estado |
 |---|---|
-| Sitio público (inicio, listado y detalle de artículos, SEO) | Operativo |
-| Login con JWT, roles y protección de rutas | Operativo |
+| Sitio público (inicio, listado con filtro, detalle con fuentes, SEO) | Operativo |
+| Login con JWT, roles, protección de rutas y recuperación de contraseña | Operativo |
+| Panel interno: creación y edición de artículos con fuentes | Operativo |
+| Panel interno: revisión (aprobar, devolver con motivo, publicar) e historial | Operativo |
 | Panel interno: administración de usuarios (CRUD) | Operativo |
-| Base de datos PostgreSQL con migraciones (drizzle) | Operativo |
-| Despliegue en Railway (entorno QA) | Operativo, sin producción aún |
-| Panel interno: vistas de contenido y cola de revisión | Parcial (solo lectura; las acciones de aprobar y devolver no están conectadas) |
-| Crear y editar artículos desde el panel | Pendiente |
-| Integración de IA (redacción, resumen y corrección) | Fuera del alcance actual; solo existe la interfaz sin proveedor |
-| Pruebas automatizadas | Pendiente |
+| Base de datos PostgreSQL (8 tablas, 8 migraciones con drizzle) | Operativo |
+| Pruebas: 9 de lógica y 14 comprobaciones de extremo a extremo | Correctas en entorno local |
+| Despliegue en Railway (entorno QA) | No disponible al 28-11-2026; sin producción |
+| Integración de IA (redacción, resumen y corrección) | Pendiente; solo existe la interfaz sin proveedor |
 | Validación con el cliente | No realizada: el cliente nunca se conectó a las reuniones agendadas |
 
-Los requisitos se levantaron a partir de la presentación de kickoff y de la investigación pública del cliente, y no han sido validados con él.
+Los requisitos se levantaron a partir de la presentación de kickoff y de la investigación pública del cliente, y no han sido validados con él. Evidencias actuales en `fase_3/Evidencias Proyecto/`.
 
 ---
 
@@ -116,7 +116,10 @@ fase_2/
   Evidencias Individuales/  Diario de reflexión (2.1)
   Evidencias Proyecto/      Presentación, documentación y evidencias de sistema
   Otros/                    Material fuera de la revisión y tareas pendientes
-fase_3/   Evidencias de la Fase 3
+fase_3/
+  Evidencias Grupales/      Presentación final y planilla de evaluación
+  Evidencias Individuales/  Diario de reflexión (3.1) y autoevaluación (3.2)
+  Evidencias Proyecto/      Capturas y resultados de pruebas de la aplicación
 ```
 
 ---

@@ -1,0 +1,14 @@
+OK   Sin sesión, /dashboard redirige a /login
+OK   Credenciales erróneas muestran mensaje genérico
+OK   Autor no accede a Administración
+OK   Autor crea artículo con 2 fuentes y lo envía a revisión
+OK   Revisor devuelve un artículo con motivo obligatorio
+OK   Revisor aprueba el artículo
+OK   Revisor publica el artículo aprobado
+OK   Autor ve el motivo de devolución y el historial
+OK   El artículo publicado aparece en el sitio público
+OK   El detalle público muestra las fuentes citadas
+OK   /api/health responde 200
+OK   /sitemap.xml responde 200
+OK   /robots.txt responde 200
+OK   Administrador accede a la gestión de usuarios
